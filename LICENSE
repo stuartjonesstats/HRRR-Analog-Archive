@@ -1,0 +1,14 @@
+HRRR Analog Archive
+
+Copyright 2026 Stuart Jones. All rights reserved for the original project
+code and documentation. No public software license is granted in this
+private snapshot.
+
+This notice does not restrict rights in the upstream data. NOAA HRRR and
+NCEI Storm Events are the sources for the processed forecast and report
+data. This is an independently processed derivative. NOAA does not endorse
+this project. See docs/methodology.md and history/events.md for provenance.
+
+The bundled US Atlas state geometry is distributed under the separate
+terms in history/US-Atlas-LICENSE. Third-party dependencies retain their
+own licenses.

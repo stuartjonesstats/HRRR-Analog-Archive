@@ -12,3 +12,4 @@ __pycache__/
 *.parquet
 *.log
 .env
+.ruff_cache/

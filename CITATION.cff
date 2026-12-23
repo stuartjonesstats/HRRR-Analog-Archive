@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite this version of the data and acknowledge NOAA HRRR and NCEI Storm Events."
+type: dataset
+title: "HRRR Analog Archive: CONUS Forecast Environments and Storm Report Matches"
+authors:
+  - family-names: Jones
+    given-names: Stuart
+version: "2026.12.23"
+date-released: 2026-12-23
+repository-code: "https://github.com/stuartjonesstats/HRRR-Analog-Archive"
+url: "https://github.com/stuartjonesstats/HRRR-Analog-Archive/releases/tag/v2026.12.23"
+keywords:
+  - HRRR
+  - severe weather
+  - analog forecasting
+  - meteorology
+  - Parquet

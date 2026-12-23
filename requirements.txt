@@ -1,0 +1,8 @@
+# Examples
+duckdb>=1.2
+# Standalone HRRR builder (macOS/Linux) and Parquet export
+numpy>=1.26
+matplotlib>=3.8
+pyproj>=3.6
+eccodes>=2.38
+pyarrow>=16

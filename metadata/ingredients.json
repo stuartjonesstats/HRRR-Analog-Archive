@@ -1,0 +1,86 @@
+[
+  {
+    "key": "cape",
+    "label": "Surface CAPE",
+    "unit": "J/kg",
+    "scale": 1
+  },
+  {
+    "key": "cin",
+    "label": "Surface |CIN|",
+    "unit": "J/kg",
+    "scale": 0.1
+  },
+  {
+    "key": "dew",
+    "label": "2 m dew point",
+    "unit": "°F",
+    "scale": 0.1
+  },
+  {
+    "key": "shear6",
+    "label": "0–6 km shear",
+    "unit": "kt",
+    "scale": 0.1
+  },
+  {
+    "key": "srh1",
+    "label": "0–1 km SRH",
+    "unit": "m²/s²",
+    "scale": 0.1
+  },
+  {
+    "key": "srh3",
+    "label": "0–3 km SRH",
+    "unit": "m²/s²",
+    "scale": 0.1
+  },
+  {
+    "key": "temp",
+    "label": "2 m temperature",
+    "unit": "°F",
+    "scale": 0.1
+  },
+  {
+    "key": "pwat",
+    "label": "Precipitable water",
+    "unit": "mm",
+    "scale": 0.1
+  },
+  {
+    "key": "li",
+    "label": "500–1000 hPa lifted index",
+    "unit": "K",
+    "scale": 0.1
+  },
+  {
+    "key": "shear1",
+    "label": "0–1 km shear",
+    "unit": "kt",
+    "scale": 0.1
+  },
+  {
+    "key": "cape90",
+    "label": "90 hPa layer CAPE",
+    "unit": "J/kg",
+    "scale": 1
+  },
+  {
+    "key": "cin90",
+    "label": "90 hPa layer |CIN|",
+    "unit": "J/kg",
+    "scale": 0.1
+  },
+  {
+    "key": "cape180",
+    "label": "180 hPa layer CAPE",
+    "unit": "J/kg",
+    "scale": 1
+  },
+  {
+    "key": "cin180",
+    "label": "180 hPa layer |CIN|",
+    "unit": "J/kg",
+    "scale": 0.1
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "first_utc": "2014-08-11T21:00Z",
+  "last_utc": "2026-12-23T03:00Z",
+  "frames": 19347,
+  "scheduled": 19366,
+  "points_per_frame": 24317,
+  "rows": 470460999,
+  "baseline": 18047,
+  "event_frames": 1560,
+  "months": 149,
+  "gap_count": 19
+}
