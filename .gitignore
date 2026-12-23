@@ -1,0 +1,14 @@
+.venv/
+.work/
+data/
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
+*.part
+*.sqlite*
+*.bin
+*.npz
+*.parquet
+*.log
+.env
