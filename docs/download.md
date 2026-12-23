@@ -4,11 +4,10 @@ Run these commands from the repository root with Python 3.10 or later. Downloadi
 
 ## Access
 
-For a private release, authenticate GitHub CLI with an account that has access to the repository.
+This release is public. You can download files without a GitHub account.
 
 ```sh
-gh auth login --hostname github.com
-python3 scripts/download_archive.py --month 2023-03
+python3 scripts/download_archive.py --anonymous --month 2023-03
 ```
 
 The downloader looks for `GH_TOKEN`, then `GITHUB_TOKEN`, then the active GitHub CLI credentials. If using a fine-grained token, grant read access to repository contents. Credentials go only to the GitHub API and are dropped on redirects to signed file URLs. Public releases also support `--anonymous` to skip the credential lookup. A private release may return a 404 when the account lacks access. Check the tag, account and token permissions if this happens. See [GitHub release asset downloads](https://docs.github.com/en/rest/releases/assets#get-a-release-asset).

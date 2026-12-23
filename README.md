@@ -6,15 +6,15 @@ Search **470,460,999 forecast point-hours** over the contiguous United States. E
 
 ## Try a month
 
-With Python 3.10+ and GitHub CLI authenticated to an account with access, run these commands in a terminal. The March 2023 example downloads only one monthly file.
+With Git and Python 3.10 or later, run these commands in a terminal. No GitHub account is required. The March 2023 example downloads only one monthly file.
 
 ```sh
-gh repo clone stuartjonesstats/HRRR-Analog-Archive
+git clone https://github.com/stuartjonesstats/HRRR-Analog-Archive.git
 cd HRRR-Analog-Archive
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install duckdb
-python scripts/download_archive.py --month 2023-03
+python scripts/download_archive.py --anonymous --month 2023-03
 python scripts/verify_archive.py --month 2023-03
 python examples/load_data.py data/parquet/2023-03.parquet
 ```
@@ -68,4 +68,12 @@ Use `python scripts/audit_parquet.py` to validate the complete Parquet release a
 
 ## Sources and citation
 
-This independent dataset transforms [NOAA HRRR forecasts](https://registry.opendata.aws/noaa-hrrr-pds/) and [NCEI Storm Events](https://www.ncei.noaa.gov/stormevents/) using [US Atlas](https://github.com/topojson/us-atlas) state geometry. NOAA does not endorse this project. The HRRR files are sampled and repacked, and the report labels are derived. See [source notes](history/events.md), [license information](LICENSE) and [citation metadata](CITATION.cff).
+This independent dataset transforms [NOAA HRRR forecasts](https://registry.opendata.aws/noaa-hrrr-pds/) and [NCEI Storm Events](https://www.ncei.noaa.gov/stormevents/) using [US Atlas](https://github.com/topojson/us-atlas) state geometry. NOAA does not endorse this project. The HRRR files are sampled and repacked, and the report labels are derived. See [source notes](history/events.md), [licensing](#licensing) and [citation metadata](CITATION.cff).
+
+## Licensing
+
+The [MIT License](LICENSE) applies to all original project software, examples, notebooks and documentation. Include the copyright and permission notice with copies or substantial portions.
+
+Stuart Jones dedicates all rights he holds in the dataset, including its selection, arrangement, derived labels, metadata and database rights, under [CC0 1.0 Universal](LICENSE-DATA). You may use, modify and redistribute these contributions for any purpose, including commercial use. Citation is appreciated.
+
+These grants include the previously released **v2026.12.23** source and all 300 data assets. They supersede the earlier reservation of rights in that snapshot. Third-party materials retain their own terms. Keep the [US Atlas notice](history/US-Atlas-LICENSE) with the bundled geometry. Please credit [NOAA HRRR](https://registry.opendata.aws/noaa-hrrr-pds/) and [NCEI Storm Events](https://www.ncei.noaa.gov/stormevents/) and identify the data as processed. Do not imply NOAA endorsement.

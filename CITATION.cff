@@ -1,6 +1,7 @@
 cff-version: 1.2.0
 message: "Please cite this version of the data and acknowledge NOAA HRRR and NCEI Storm Events."
 type: dataset
+license: CC0-1.0
 title: "HRRR Analog Archive: CONUS Forecast Environments and Storm Report Matches"
 authors:
   - family-names: Jones
